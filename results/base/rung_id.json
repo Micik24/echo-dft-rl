@@ -1,0 +1,139 @@
+{
+ "n": 100,
+ "n_errors": 0,
+ "reward_mean": 0.04,
+ "score_0_100": 4.0000000000000036,
+ "solve_rate": 0.05,
+ "first_run_rate": 0.02,
+ "mean_runs": 8.68,
+ "mean_runs_when_solved": 2.6,
+ "mean_qe_runs_used": 1.93,
+ "mean_turns": 6.74,
+ "mean_output_tokens": 4258.79,
+ "mean_seq_len": 10953.07,
+ "max_seq_len": 17869,
+ "format_error_rate": 0.002777777777777778,
+ "format_error_episode_rate": 0.01,
+ "no_tool_call_rate": 0.81,
+ "truncated_turn_rate": 0.22255192878338279,
+ "retokenized_turns": 0,
+ "termination": {
+  "max_runs": 12,
+  "max_turns": 2,
+  "no_tool_call": 81,
+  "solved": 5
+ },
+ "tool_calls_per_episode": {
+  "invalid": 0.01,
+  "qe_run": 2.36,
+  "query_pool": 1.23
+ },
+ "n_tasks": 100,
+ "ci": {
+  "mean_runs_ci95": [
+   8.37,
+   8.93
+  ],
+  "score_ci95": [
+   0.9,
+   8.0
+  ],
+  "solved_pct_ci95": [
+   1.0,
+   10.0
+  ]
+ },
+ "by_structure": {
+  "cscl": {
+   "n": 30,
+   "score_0_100": 9.6,
+   "solve_rate": 0.1,
+   "mean_runs": 8.23,
+   "first_run_rate": 0.067
+  },
+  "fluorite": {
+   "n": 27,
+   "score_0_100": 1.4,
+   "solve_rate": 0.037,
+   "mean_runs": 8.89,
+   "first_run_rate": 0.0
+  },
+  "halfheusler": {
+   "n": 17,
+   "score_0_100": 0.0,
+   "solve_rate": 0.0,
+   "mean_runs": 9.0,
+   "first_run_rate": 0.0
+  },
+  "rocksalt": {
+   "n": 16,
+   "score_0_100": 4.7,
+   "solve_rate": 0.062,
+   "mean_runs": 8.62,
+   "first_run_rate": 0.0
+  },
+  "zincblende": {
+   "n": 10,
+   "score_0_100": 0.0,
+   "solve_rate": 0.0,
+   "mean_runs": 9.0,
+   "first_run_rate": 0.0
+  }
+ },
+ "by_version": {
+  "normal": {
+   "n": 100,
+   "score_0_100": 4.0,
+   "solve_rate": 0.05,
+   "mean_runs": 8.68,
+   "first_run_rate": 0.02
+  }
+ },
+ "by_klass": {
+  "closed shell": {
+   "n": 18,
+   "score_0_100": 0.0,
+   "solve_rate": 0.0,
+   "mean_runs": 9.0,
+   "first_run_rate": 0.0
+  },
+  "magnetic 3d": {
+   "n": 23,
+   "score_0_100": 12.5,
+   "solve_rate": 0.13,
+   "mean_runs": 8.0,
+   "first_run_rate": 0.087
+  },
+  "other": {
+   "n": 59,
+   "score_0_100": 1.9,
+   "solve_rate": 0.034,
+   "mean_runs": 8.85,
+   "first_run_rate": 0.0
+  }
+ },
+ "by_magnet": {
+  "nonmagnetic": {
+   "n": 66,
+   "score_0_100": 1.7,
+   "solve_rate": 0.03,
+   "mean_runs": 8.86,
+   "first_run_rate": 0.0
+  },
+  "strong_magnet": {
+   "n": 22,
+   "score_0_100": 13.1,
+   "solve_rate": 0.136,
+   "mean_runs": 7.95,
+   "first_run_rate": 0.091
+  },
+  "weak_magnet": {
+   "n": 12,
+   "score_0_100": 0.0,
+   "solve_rate": 0.0,
+   "mean_runs": 9.0,
+   "first_run_rate": 0.0
+  }
+ },
+ "weak_magnet_max_muB": 1.0
+}

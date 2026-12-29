@@ -1,0 +1,181 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "lora": "checkpoints/model_b/it000050/adapter",
+  "k": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "heldout_frac": 1.0,
+  "n_items": 100,
+  "splits": {
+    "test_id": {
+      "n_items": 500,
+      "by_k": {
+        "0": {
+          "n_tokens": 1858,
+          "value_nll_per_token": 1.1028813646298403,
+          "by_key": {
+            "pressure_GPa": 1.7322514889290999,
+            "band_gap_eV": 0.2787110552860557,
+            "magnetic_moment": 0.6890755225074212,
+            "band_width_eV": 1.4805188130978528
+          }
+        },
+        "1": {
+          "n_tokens": 1858,
+          "value_nll_per_token": 1.0661927456270126,
+          "by_key": {
+            "pressure_GPa": 1.6220631238586891,
+            "band_gap_eV": 0.30039452126017807,
+            "magnetic_moment": 0.6805967470556357,
+            "band_width_eV": 1.4479812436874964
+          }
+        },
+        "2": {
+          "n_tokens": 1858,
+          "value_nll_per_token": 1.058355623352015,
+          "by_key": {
+            "pressure_GPa": 1.612303318659146,
+            "band_gap_eV": 0.3079257709417104,
+            "magnetic_moment": 0.6608131883988356,
+            "band_width_eV": 1.4396556684991184
+          }
+        },
+        "3": {
+          "n_tokens": 1858,
+          "value_nll_per_token": 1.0557052551420463,
+          "by_key": {
+            "pressure_GPa": 1.620823839914957,
+            "band_gap_eV": 0.29904709435079463,
+            "magnetic_moment": 0.655572739437165,
+            "band_width_eV": 1.4327572879546897
+          }
+        },
+        "4": {
+          "n_tokens": 1858,
+          "value_nll_per_token": 1.0548124946506197,
+          "by_key": {
+            "pressure_GPa": 1.617782160441385,
+            "band_gap_eV": 0.29774881584411245,
+            "magnetic_moment": 0.6540547053157174,
+            "band_width_eV": 1.4349558027934182
+          }
+        }
+      }
+    },
+    "test_rearranged": {
+      "n_items": 500,
+      "by_k": {
+        "0": {
+          "n_tokens": 1828,
+          "value_nll_per_token": 1.045717328900678,
+          "by_key": {
+            "pressure_GPa": 1.7034369344568305,
+            "band_gap_eV": 0.08500214066719566,
+            "magnetic_moment": 0.639139201636343,
+            "band_width_eV": 1.4884562279504472
+          }
+        },
+        "1": {
+          "n_tokens": 1828,
+          "value_nll_per_token": 1.0111388450699117,
+          "by_key": {
+            "pressure_GPa": 1.630527384564121,
+            "band_gap_eV": 0.08037337703021605,
+            "magnetic_moment": 0.6268977255856152,
+            "band_width_eV": 1.4507411784125557
+          }
+        },
+        "2": {
+          "n_tokens": 1828,
+          "value_nll_per_token": 1.000216171024531,
+          "by_key": {
+            "pressure_GPa": 1.6175187936955606,
+            "band_gap_eV": 0.0734258016944344,
+            "magnetic_moment": 0.6195038316508565,
+            "band_width_eV": 1.4357168893846493
+          }
+        },
+        "3": {
+          "n_tokens": 1828,
+          "value_nll_per_token": 1.0004740192017962,
+          "by_key": {
+            "pressure_GPa": 1.6274913829967872,
+            "band_gap_eV": 0.06619330391638453,
+            "magnetic_moment": 0.6225081122750425,
+            "band_width_eV": 1.4294360656994793
+          }
+        },
+        "4": {
+          "n_tokens": 1828,
+          "value_nll_per_token": 0.9999787835835287,
+          "by_key": {
+            "pressure_GPa": 1.6232138135211365,
+            "band_gap_eV": 0.06543802457251141,
+            "magnetic_moment": 0.6286197811147125,
+            "band_width_eV": 1.4274884049833507
+          }
+        }
+      }
+    },
+    "test_perovskite": {
+      "n_items": 500,
+      "by_k": {
+        "0": {
+          "n_tokens": 1850,
+          "value_nll_per_token": 1.1375454671286827,
+          "by_key": {
+            "pressure_GPa": 1.6821018143298585,
+            "band_gap_eV": 0.46231585492444977,
+            "magnetic_moment": 0.741160306375727,
+            "band_width_eV": 1.4990511381139744
+          }
+        },
+        "1": {
+          "n_tokens": 1850,
+          "value_nll_per_token": 1.0972778762465505,
+          "by_key": {
+            "pressure_GPa": 1.5847487046169524,
+            "band_gap_eV": 0.46097738612564676,
+            "magnetic_moment": 0.7605545692950129,
+            "band_width_eV": 1.4320608463233422
+          }
+        },
+        "2": {
+          "n_tokens": 1850,
+          "value_nll_per_token": 1.0851970423451822,
+          "by_key": {
+            "pressure_GPa": 1.5805004442735,
+            "band_gap_eV": 0.4490496823694464,
+            "magnetic_moment": 0.7288814292190806,
+            "band_width_eV": 1.428916515158309
+          }
+        },
+        "3": {
+          "n_tokens": 1850,
+          "value_nll_per_token": 1.0900594887618895,
+          "by_key": {
+            "pressure_GPa": 1.5727816821160059,
+            "band_gap_eV": 0.4496629632483736,
+            "magnetic_moment": 0.7453739001671404,
+            "band_width_eV": 1.4400466811490376
+          }
+        },
+        "4": {
+          "n_tokens": 1850,
+          "value_nll_per_token": 1.0832643163662228,
+          "by_key": {
+            "pressure_GPa": 1.5705059213885257,
+            "band_gap_eV": 0.44898754604883584,
+            "magnetic_moment": 0.737415921086282,
+            "band_width_eV": 1.4244999135383978
+          }
+        }
+      }
+    }
+  },
+  "wall_s": 865.3
+}

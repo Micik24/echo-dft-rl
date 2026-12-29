@@ -1,0 +1,8 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+wandb/
+gpu_instance.json

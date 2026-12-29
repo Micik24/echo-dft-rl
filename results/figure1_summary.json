@@ -1,0 +1,91 @@
+{
+  "note": "Figure 1 plots item-weighted means over the 100 unseen crystals per tier (averaging value_nll_per_token across probe_nll_<split>_items.jsonl). Aggregate probe_nll.json stores token-weighted means (total token loss / total tokens). Both agree within 0.006 nats.",
+  "crystal_blind_prior": {
+    "description": "Empirical per-field token distribution over formatted DFT output strings fitted solely on training-set DFT values with zero access to crystal identity or structure.",
+    "nll_nats_per_token": {
+      "test_id": 1.016,
+      "test_rearranged": 0.945,
+      "test_perovskite": 1.046
+    }
+  },
+  "splits": {
+    "test_id": {
+      "crystal_blind_prior": 1.016,
+      "arms": {
+        "base": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.4575,
+          "k0_token_weighted_mean": 1.4631,
+          "k4_item_weighted_mean": 1.1753,
+          "k4_token_weighted_mean": 1.1819
+        },
+        "model_a": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.4612,
+          "k0_token_weighted_mean": 1.4669,
+          "k4_item_weighted_mean": 1.1819,
+          "k4_token_weighted_mean": 1.1887
+        },
+        "model_b": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.0983,
+          "k0_token_weighted_mean": 1.1029,
+          "k4_item_weighted_mean": 1.0501,
+          "k4_token_weighted_mean": 1.0548
+        }
+      }
+    },
+    "test_rearranged": {
+      "crystal_blind_prior": 0.945,
+      "arms": {
+        "base": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.4325,
+          "k0_token_weighted_mean": 1.4352,
+          "k4_item_weighted_mean": 1.122,
+          "k4_token_weighted_mean": 1.1265
+        },
+        "model_a": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.43,
+          "k0_token_weighted_mean": 1.4326,
+          "k4_item_weighted_mean": 1.1269,
+          "k4_token_weighted_mean": 1.1314
+        },
+        "model_b": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.0437,
+          "k0_token_weighted_mean": 1.0457,
+          "k4_item_weighted_mean": 0.9975,
+          "k4_token_weighted_mean": 1.0
+        }
+      }
+    },
+    "test_perovskite": {
+      "crystal_blind_prior": 1.046,
+      "arms": {
+        "base": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.4863,
+          "k0_token_weighted_mean": 1.49,
+          "k4_item_weighted_mean": 1.1971,
+          "k4_token_weighted_mean": 1.2041
+        },
+        "model_a": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.4896,
+          "k0_token_weighted_mean": 1.4934,
+          "k4_item_weighted_mean": 1.2015,
+          "k4_token_weighted_mean": 1.2087
+        },
+        "model_b": {
+          "n_items": 100,
+          "k0_item_weighted_mean": 1.1336,
+          "k0_token_weighted_mean": 1.1375,
+          "k4_item_weighted_mean": 1.0785,
+          "k4_token_weighted_mean": 1.0833
+        }
+      }
+    }
+  }
+}

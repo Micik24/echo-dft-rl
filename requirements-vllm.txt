@@ -1,0 +1,4 @@
+# Rollout server environment, kept apart from the trainer because vLLM pins its own torch
+# (vllm 0.35.0 requires torch==2.14.0 and transformers<5.26). Only token ids cross between the
+# two environments, so the version difference cannot change a prompt.
+vllm==0.35.0

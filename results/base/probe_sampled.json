@@ -1,0 +1,478 @@
+{
+ "added_after_step": 40,
+ "mode": "teacher_forced",
+ "n_samples": 25,
+ "temperature": 1.0,
+ "k": [
+  0,
+  2,
+  4
+ ],
+ "baseline_means": {
+  "pressure_GPa": 2.5681736909323116,
+  "band_gap_eV": 0.1547994891443167,
+  "magnetic_moment": 0.6367535121328225,
+  "band_width_eV": 6.556017879948914
+ },
+ "baseline_medians": {
+  "pressure_GPa": 0.03,
+  "band_gap_eV": 0.0,
+  "magnetic_moment": 0.0,
+  "band_width_eV": 6.39
+ },
+ "splits": {
+  "test_id": {
+   "n_items": 300,
+   "by_k": {
+    "0": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 13.310899999999998,
+      "parse_fail": 0.0,
+      "mae_imputed": 13.310899999999998,
+      "baseline_mae": 8.976525159642401,
+      "skill": -0.48285664700685427,
+      "median_baseline_mae": 8.6924,
+      "skill_vs_median": -0.5313262160047858,
+      "copy_answer_rate": 1.0
+     },
+     "band_gap_eV": {
+      "mae": 0.2365,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.2365,
+      "baseline_mae": 0.35105162196679435,
+      "skill": 0.3263099065744516,
+      "median_baseline_mae": 0.2365,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.91
+     },
+     "magnetic_moment": {
+      "mae": 0.7641,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.7641,
+      "baseline_mae": 0.8358767560664113,
+      "skill": 0.08587002275812605,
+      "median_baseline_mae": 0.5803,
+      "skill_vs_median": -0.31673272445286904,
+      "copy_answer_rate": 0.84
+     },
+     "band_width_eV": {
+      "mae": 3.2012,
+      "parse_fail": 0.0,
+      "mae_imputed": 3.2012,
+      "baseline_mae": 2.430261072796935,
+      "skill": -0.3172247359892937,
+      "median_baseline_mae": 2.4283,
+      "skill_vs_median": -0.31828851459869045,
+      "copy_answer_rate": 0.49
+     },
+     "metal_vs_insulator_acc": 0.87,
+     "magnetic_acc": 0.58,
+     "all_four_parsed": 1.0
+    },
+    "2": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 10.2373,
+      "parse_fail": 0.0,
+      "mae_imputed": 10.2373,
+      "baseline_mae": 8.976525159642401,
+      "skill": -0.14045243765660254,
+      "median_baseline_mae": 8.6924,
+      "skill_vs_median": -0.17772997100915755,
+      "copy_answer_rate": 0.13,
+      "copy_context_rate": 0.01
+     },
+     "band_gap_eV": {
+      "mae": 0.2365,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.2365,
+      "baseline_mae": 0.35105162196679435,
+      "skill": 0.3263099065744516,
+      "median_baseline_mae": 0.2365,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.91,
+      "copy_context_rate": 0.99
+     },
+     "magnetic_moment": {
+      "mae": 0.5945,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.5945,
+      "baseline_mae": 0.8358767560664113,
+      "skill": 0.2887707479776285,
+      "median_baseline_mae": 0.5803,
+      "skill_vs_median": -0.02447010167154917,
+      "copy_answer_rate": 0.57,
+      "copy_context_rate": 0.8
+     },
+     "band_width_eV": {
+      "mae": 2.9813,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.9813,
+      "baseline_mae": 2.430261072796935,
+      "skill": -0.2267406302026993,
+      "median_baseline_mae": 2.4283,
+      "skill_vs_median": -0.22773133467858164,
+      "copy_answer_rate": 0.1,
+      "copy_context_rate": 0.02
+     },
+     "metal_vs_insulator_acc": 0.87,
+     "magnetic_acc": 0.63,
+     "all_four_parsed": 1.0
+    },
+    "4": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 10.3693,
+      "parse_fail": 0.0,
+      "mae_imputed": 10.3693,
+      "baseline_mae": 8.976525159642401,
+      "skill": -0.15515745966149375,
+      "median_baseline_mae": 8.6924,
+      "skill_vs_median": -0.19291565045326964,
+      "copy_answer_rate": 0.17,
+      "copy_context_rate": 0.0
+     },
+     "band_gap_eV": {
+      "mae": 0.2365,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.2365,
+      "baseline_mae": 0.35105162196679435,
+      "skill": 0.3263099065744516,
+      "median_baseline_mae": 0.2365,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.91,
+      "copy_context_rate": 1.0
+     },
+     "magnetic_moment": {
+      "mae": 0.5811999999999999,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.5811999999999999,
+      "baseline_mae": 0.8358767560664113,
+      "skill": 0.30468218456618623,
+      "median_baseline_mae": 0.5803,
+      "skill_vs_median": -0.0015509219369289617,
+      "copy_answer_rate": 0.62,
+      "copy_context_rate": 0.89
+     },
+     "band_width_eV": {
+      "mae": 2.9076,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.9076,
+      "baseline_mae": 2.430261072796935,
+      "skill": -0.19641467023693293,
+      "median_baseline_mae": 2.4283,
+      "skill_vs_median": -0.1973808837458304,
+      "copy_answer_rate": 0.16,
+      "copy_context_rate": 0.01
+     },
+     "metal_vs_insulator_acc": 0.87,
+     "magnetic_acc": 0.65,
+     "all_four_parsed": 1.0
+    }
+   }
+  },
+  "test_rearranged": {
+   "n_items": 300,
+   "by_k": {
+    "0": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 10.0238,
+      "parse_fail": 0.0,
+      "mae_imputed": 10.0238,
+      "baseline_mae": 7.672688633461047,
+      "skill": -0.3064260103408363,
+      "median_baseline_mae": 7.1636,
+      "skill_vs_median": -0.3992685242057066,
+      "copy_answer_rate": 0.99
+     },
+     "band_gap_eV": {
+      "mae": 0.0322,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.0322,
+      "baseline_mae": 0.17771151979565772,
+      "skill": 0.818807469335554,
+      "median_baseline_mae": 0.0322,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.94
+     },
+     "magnetic_moment": {
+      "mae": 1.1897,
+      "parse_fail": 0.0,
+      "mae_imputed": 1.1897,
+      "baseline_mae": 0.9297014048531289,
+      "skill": -0.27965817174165153,
+      "median_baseline_mae": 0.6862,
+      "skill_vs_median": -0.7337510929758086,
+      "copy_answer_rate": 0.88
+     },
+     "band_width_eV": {
+      "mae": 3.2949,
+      "parse_fail": 0.0,
+      "mae_imputed": 3.2949,
+      "baseline_mae": 2.155346079182631,
+      "skill": -0.5287104153823505,
+      "median_baseline_mae": 2.1052999999999997,
+      "skill_vs_median": -0.5650501116230469,
+      "copy_answer_rate": 0.48
+     },
+     "metal_vs_insulator_acc": 0.97,
+     "magnetic_acc": 0.57,
+     "all_four_parsed": 1.0
+    },
+    "2": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 8.7042,
+      "parse_fail": 0.0,
+      "mae_imputed": 8.7042,
+      "baseline_mae": 7.672688633461047,
+      "skill": -0.13443936223874275,
+      "median_baseline_mae": 7.1636,
+      "skill_vs_median": -0.2150594673069408,
+      "copy_answer_rate": 0.12,
+      "copy_context_rate": 0.0
+     },
+     "band_gap_eV": {
+      "mae": 0.0322,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.0322,
+      "baseline_mae": 0.17771151979565772,
+      "skill": 0.818807469335554,
+      "median_baseline_mae": 0.0322,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.94,
+      "copy_context_rate": 0.99
+     },
+     "magnetic_moment": {
+      "mae": 0.6922,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.6922,
+      "baseline_mae": 0.9297014048531289,
+      "skill": 0.2554598751957877,
+      "median_baseline_mae": 0.6862,
+      "skill_vs_median": -0.008743806470416837,
+      "copy_answer_rate": 0.59,
+      "copy_context_rate": 0.85
+     },
+     "band_width_eV": {
+      "mae": 2.687,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.687,
+      "baseline_mae": 2.155346079182631,
+      "skill": -0.24666754260595924,
+      "median_baseline_mae": 2.1052999999999997,
+      "skill_vs_median": -0.27630266470336773,
+      "copy_answer_rate": 0.08,
+      "copy_context_rate": 0.01
+     },
+     "metal_vs_insulator_acc": 0.97,
+     "magnetic_acc": 0.72,
+     "all_four_parsed": 1.0
+    },
+    "4": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 8.4307,
+      "parse_fail": 0.0,
+      "mae_imputed": 8.4307,
+      "baseline_mae": 7.672688633461047,
+      "skill": -0.09879344813149604,
+      "median_baseline_mae": 7.1636,
+      "skill_vs_median": -0.1768803394941092,
+      "copy_answer_rate": 0.19,
+      "copy_context_rate": 0.03
+     },
+     "band_gap_eV": {
+      "mae": 0.0322,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.0322,
+      "baseline_mae": 0.17771151979565772,
+      "skill": 0.818807469335554,
+      "median_baseline_mae": 0.0322,
+      "skill_vs_median": 0.0,
+      "copy_answer_rate": 0.94,
+      "copy_context_rate": 1.0
+     },
+     "magnetic_moment": {
+      "mae": 0.7825,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.7825,
+      "baseline_mae": 0.9297014048531289,
+      "skill": 0.15833191612352493,
+      "median_baseline_mae": 0.6862,
+      "skill_vs_median": -0.14033809385018925,
+      "copy_answer_rate": 0.57,
+      "copy_context_rate": 0.9
+     },
+     "band_width_eV": {
+      "mae": 2.5648,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.5648,
+      "baseline_mae": 2.155346079182631,
+      "skill": -0.18997131123028077,
+      "median_baseline_mae": 2.1052999999999997,
+      "skill_vs_median": -0.21825868047309194,
+      "copy_answer_rate": 0.14,
+      "copy_context_rate": 0.01
+     },
+     "metal_vs_insulator_acc": 0.97,
+     "magnetic_acc": 0.64,
+     "all_four_parsed": 1.0
+    }
+   }
+  },
+  "test_perovskite": {
+   "n_items": 300,
+   "by_k": {
+    "0": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 9.1968,
+      "parse_fail": 0.0,
+      "mae_imputed": 9.1968,
+      "baseline_mae": 5.747898212005108,
+      "skill": -0.6000283339728403,
+      "median_baseline_mae": 5.5977,
+      "skill_vs_median": -0.6429605016346001,
+      "copy_answer_rate": 1.0
+     },
+     "band_gap_eV": {
+      "mae": 0.4754,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.4754,
+      "baseline_mae": 0.4440877139208173,
+      "skill": -0.07050923747186988,
+      "median_baseline_mae": 0.3574,
+      "skill_vs_median": -0.3301622831561275,
+      "copy_answer_rate": 0.83
+     },
+     "magnetic_moment": {
+      "mae": 1.1512,
+      "parse_fail": 0.0,
+      "mae_imputed": 1.1512,
+      "baseline_mae": 0.9975715453384418,
+      "skill": -0.15400244261120877,
+      "median_baseline_mae": 0.7692,
+      "skill_vs_median": -0.49661986479459186,
+      "copy_answer_rate": 0.75
+     },
+     "band_width_eV": {
+      "mae": 3.0608999999999997,
+      "parse_fail": 0.0,
+      "mae_imputed": 3.0608999999999997,
+      "baseline_mae": 2.2583982120051087,
+      "skill": -0.3553411367973027,
+      "median_baseline_mae": 2.2782,
+      "skill_vs_median": -0.34356070582038445,
+      "copy_answer_rate": 0.42
+     },
+     "metal_vs_insulator_acc": 0.74,
+     "magnetic_acc": 0.65,
+     "all_four_parsed": 1.0
+    },
+    "2": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 7.662100000000001,
+      "parse_fail": 0.0,
+      "mae_imputed": 7.662100000000001,
+      "baseline_mae": 5.747898212005108,
+      "skill": -0.33302638936731266,
+      "median_baseline_mae": 5.5977,
+      "skill_vs_median": -0.36879432624113484,
+      "copy_answer_rate": 0.08,
+      "copy_context_rate": 0.01
+     },
+     "band_gap_eV": {
+      "mae": 0.3809,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.3809,
+      "baseline_mae": 0.4440877139208173,
+      "skill": 0.14228656173109966,
+      "median_baseline_mae": 0.3574,
+      "skill_vs_median": -0.06575265808617803,
+      "copy_answer_rate": 0.81,
+      "copy_context_rate": 0.93
+     },
+     "magnetic_moment": {
+      "mae": 0.8667,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.8667,
+      "baseline_mae": 0.9975715453384418,
+      "skill": 0.13119013463244045,
+      "median_baseline_mae": 0.7692,
+      "skill_vs_median": -0.12675507020280818,
+      "copy_answer_rate": 0.45,
+      "copy_context_rate": 0.75
+     },
+     "band_width_eV": {
+      "mae": 2.8531999999999997,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.8531999999999997,
+      "baseline_mae": 2.2583982120051087,
+      "skill": -0.2633732991963358,
+      "median_baseline_mae": 2.2782,
+      "skill_vs_median": -0.2523922394873144,
+      "copy_answer_rate": 0.05,
+      "copy_context_rate": 0.01
+     },
+     "metal_vs_insulator_acc": 0.76,
+     "magnetic_acc": 0.62,
+     "all_four_parsed": 1.0
+    },
+    "4": {
+     "n": 100,
+     "pressure_GPa": {
+      "mae": 7.1263,
+      "parse_fail": 0.0,
+      "mae_imputed": 7.1263,
+      "baseline_mae": 5.747898212005108,
+      "skill": -0.2398097073319687,
+      "median_baseline_mae": 5.5977,
+      "skill_vs_median": -0.27307644211015236,
+      "copy_answer_rate": 0.16,
+      "copy_context_rate": 0.05
+     },
+     "band_gap_eV": {
+      "mae": 0.4057,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.4057,
+      "baseline_mae": 0.4440877139208173,
+      "skill": 0.08644173823656376,
+      "median_baseline_mae": 0.3574,
+      "skill_vs_median": -0.13514269725797434,
+      "copy_answer_rate": 0.81,
+      "copy_context_rate": 0.98
+     },
+     "magnetic_moment": {
+      "mae": 0.941,
+      "parse_fail": 0.0,
+      "mae_imputed": 0.941,
+      "baseline_mae": 0.9975715453384418,
+      "skill": 0.05670926120817643,
+      "median_baseline_mae": 0.7692,
+      "skill_vs_median": -0.22334893395735822,
+      "copy_answer_rate": 0.49,
+      "copy_context_rate": 0.82
+     },
+     "band_width_eV": {
+      "mae": 2.725,
+      "parse_fail": 0.0,
+      "mae_imputed": 2.725,
+      "baseline_mae": 2.2583982120051087,
+      "skill": -0.2066074023237121,
+      "median_baseline_mae": 2.2782,
+      "skill_vs_median": -0.19611974365727325,
+      "copy_answer_rate": 0.09,
+      "copy_context_rate": 0.0
+     },
+     "metal_vs_insulator_acc": 0.76,
+     "magnetic_acc": 0.62,
+     "all_four_parsed": 1.0
+    }
+   }
+  }
+ }
+}

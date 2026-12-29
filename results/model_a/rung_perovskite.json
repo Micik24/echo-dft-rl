@@ -1,0 +1,112 @@
+{
+ "n": 100,
+ "n_errors": 0,
+ "reward_mean": 0.07125,
+ "score_0_100": 7.1250000000000036,
+ "solve_rate": 0.09,
+ "first_run_rate": 0.04,
+ "mean_runs": 8.43,
+ "mean_runs_when_solved": 2.6666666666666665,
+ "mean_qe_runs_used": 6.65,
+ "mean_turns": 11.02,
+ "mean_output_tokens": 5234.27,
+ "mean_seq_len": 16496.62,
+ "max_seq_len": 28208,
+ "format_error_rate": 0.0022471910112359553,
+ "format_error_episode_rate": 0.02,
+ "no_tool_call_rate": 0.22,
+ "truncated_turn_rate": 0.1424682395644283,
+ "retokenized_turns": 0,
+ "termination": {
+  "context_cap": 5,
+  "max_runs": 61,
+  "max_turns": 3,
+  "no_tool_call": 22,
+  "solved": 9
+ },
+ "tool_calls_per_episode": {
+  "invalid": 0.02,
+  "qe_run": 7.55,
+  "query_pool": 1.33
+ },
+ "n_tasks": 100,
+ "ci": {
+  "mean_runs_ci95": [
+   8.02,
+   8.78
+  ],
+  "score_ci95": [
+   2.8,
+   12.3
+  ],
+  "solved_pct_ci95": [
+   4.0,
+   15.0
+  ]
+ },
+ "by_structure": {
+  "perovskite": {
+   "n": 100,
+   "score_0_100": 7.1,
+   "solve_rate": 0.09,
+   "mean_runs": 8.43,
+   "first_run_rate": 0.04
+  }
+ },
+ "by_version": {
+  "normal": {
+   "n": 100,
+   "score_0_100": 7.1,
+   "solve_rate": 0.09,
+   "mean_runs": 8.43,
+   "first_run_rate": 0.04
+  }
+ },
+ "by_klass": {
+  "closed shell": {
+   "n": 37,
+   "score_0_100": 7.1,
+   "solve_rate": 0.081,
+   "mean_runs": 8.43,
+   "first_run_rate": 0.027
+  },
+  "magnetic 3d": {
+   "n": 19,
+   "score_0_100": 23.0,
+   "solve_rate": 0.263,
+   "mean_runs": 7.16,
+   "first_run_rate": 0.158
+  },
+  "other": {
+   "n": 44,
+   "score_0_100": 0.3,
+   "solve_rate": 0.023,
+   "mean_runs": 8.98,
+   "first_run_rate": 0.0
+  }
+ },
+ "by_magnet": {
+  "nonmagnetic": {
+   "n": 51,
+   "score_0_100": 5.1,
+   "solve_rate": 0.059,
+   "mean_runs": 8.59,
+   "first_run_rate": 0.02
+  },
+  "strong_magnet": {
+   "n": 28,
+   "score_0_100": 16.1,
+   "solve_rate": 0.214,
+   "mean_runs": 7.71,
+   "first_run_rate": 0.107
+  },
+  "weak_magnet": {
+   "n": 21,
+   "score_0_100": 0.0,
+   "solve_rate": 0.0,
+   "mean_runs": 9.0,
+   "first_run_rate": 0.0
+  }
+ },
+ "weak_magnet_max_muB": 1.0
+}

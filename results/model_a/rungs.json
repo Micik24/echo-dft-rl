@@ -1,0 +1,394 @@
+{
+ "id": {
+  "n": 100,
+  "n_errors": 0,
+  "reward_mean": 0.0775,
+  "score_0_100": 7.74999999999999,
+  "solve_rate": 0.1,
+  "first_run_rate": 0.03,
+  "mean_runs": 8.38,
+  "mean_runs_when_solved": 2.8,
+  "mean_qe_runs_used": 6.87,
+  "mean_turns": 11.76,
+  "mean_output_tokens": 5183.05,
+  "mean_seq_len": 13179.16,
+  "max_seq_len": 19739,
+  "format_error_rate": 0.0,
+  "format_error_episode_rate": 0.0,
+  "no_tool_call_rate": 0.17,
+  "truncated_turn_rate": 0.11819727891156463,
+  "retokenized_turns": 0,
+  "termination": {
+   "max_runs": 67,
+   "max_turns": 6,
+   "no_tool_call": 17,
+   "solved": 10
+  },
+  "tool_calls_per_episode": {
+   "calc": 0.02,
+   "qe_run": 8.1,
+   "query_pool": 1.77
+  },
+  "n_tasks": 100,
+  "ci": {
+   "mean_runs_ci95": [
+    7.98,
+    8.73
+   ],
+   "score_ci95": [
+    3.4,
+    12.7
+   ],
+   "solved_pct_ci95": [
+    5.0,
+    16.0
+   ]
+  },
+  "by_structure": {
+   "cscl": {
+    "n": 30,
+    "score_0_100": 14.6,
+    "solve_rate": 0.2,
+    "mean_runs": 7.83,
+    "first_run_rate": 0.033
+   },
+   "fluorite": {
+    "n": 27,
+    "score_0_100": 2.3,
+    "solve_rate": 0.037,
+    "mean_runs": 8.81,
+    "first_run_rate": 0.0
+   },
+   "halfheusler": {
+    "n": 17,
+    "score_0_100": 0.0,
+    "solve_rate": 0.0,
+    "mean_runs": 9.0,
+    "first_run_rate": 0.0
+   },
+   "rocksalt": {
+    "n": 16,
+    "score_0_100": 10.9,
+    "solve_rate": 0.125,
+    "mean_runs": 8.12,
+    "first_run_rate": 0.062
+   },
+   "zincblende": {
+    "n": 10,
+    "score_0_100": 10.0,
+    "solve_rate": 0.1,
+    "mean_runs": 8.2,
+    "first_run_rate": 0.1
+   }
+  },
+  "by_version": {
+   "normal": {
+    "n": 100,
+    "score_0_100": 7.7,
+    "solve_rate": 0.1,
+    "mean_runs": 8.38,
+    "first_run_rate": 0.03
+   }
+  },
+  "by_klass": {
+   "closed shell": {
+    "n": 18,
+    "score_0_100": 0.0,
+    "solve_rate": 0.0,
+    "mean_runs": 9.0,
+    "first_run_rate": 0.0
+   },
+   "magnetic 3d": {
+    "n": 23,
+    "score_0_100": 21.7,
+    "solve_rate": 0.304,
+    "mean_runs": 7.26,
+    "first_run_rate": 0.043
+   },
+   "other": {
+    "n": 59,
+    "score_0_100": 4.7,
+    "solve_rate": 0.051,
+    "mean_runs": 8.63,
+    "first_run_rate": 0.034
+   }
+  },
+  "by_magnet": {
+   "nonmagnetic": {
+    "n": 66,
+    "score_0_100": 6.8,
+    "solve_rate": 0.076,
+    "mean_runs": 8.45,
+    "first_run_rate": 0.045
+   },
+   "strong_magnet": {
+    "n": 22,
+    "score_0_100": 13.1,
+    "solve_rate": 0.182,
+    "mean_runs": 7.95,
+    "first_run_rate": 0.0
+   },
+   "weak_magnet": {
+    "n": 12,
+    "score_0_100": 3.1,
+    "solve_rate": 0.083,
+    "mean_runs": 8.75,
+    "first_run_rate": 0.0
+   }
+  },
+  "weak_magnet_max_muB": 1.0
+ },
+ "rearranged": {
+  "n": 100,
+  "n_errors": 0,
+  "reward_mean": 0.06,
+  "score_0_100": 6.000000000000005,
+  "solve_rate": 0.1,
+  "first_run_rate": 0.02,
+  "mean_runs": 8.52,
+  "mean_runs_when_solved": 4.2,
+  "mean_qe_runs_used": 7.08,
+  "mean_turns": 11.88,
+  "mean_output_tokens": 5284.73,
+  "mean_seq_len": 14227.97,
+  "max_seq_len": 24224,
+  "format_error_rate": 0.0010070493454179255,
+  "format_error_episode_rate": 0.01,
+  "no_tool_call_rate": 0.22,
+  "truncated_turn_rate": 0.117003367003367,
+  "retokenized_turns": 0,
+  "termination": {
+   "context_cap": 1,
+   "max_runs": 63,
+   "max_turns": 4,
+   "no_tool_call": 22,
+   "solved": 10
+  },
+  "tool_calls_per_episode": {
+   "calc": 0.02,
+   "invalid": 0.01,
+   "qe_run": 7.93,
+   "query_pool": 1.97
+  },
+  "n_tasks": 100,
+  "ci": {
+   "mean_runs_ci95": [
+    8.19,
+    8.8
+   ],
+   "score_ci95": [
+    2.5,
+    10.1
+   ],
+   "solved_pct_ci95": [
+    5.0,
+    16.0
+   ]
+  },
+  "by_structure": {
+   "cscl": {
+    "n": 22,
+    "score_0_100": 11.4,
+    "solve_rate": 0.136,
+    "mean_runs": 8.09,
+    "first_run_rate": 0.091
+   },
+   "fluorite": {
+    "n": 16,
+    "score_0_100": 7.8,
+    "solve_rate": 0.125,
+    "mean_runs": 8.38,
+    "first_run_rate": 0.0
+   },
+   "halfheusler": {
+    "n": 27,
+    "score_0_100": 6.0,
+    "solve_rate": 0.148,
+    "mean_runs": 8.52,
+    "first_run_rate": 0.0
+   },
+   "rocksalt": {
+    "n": 25,
+    "score_0_100": 2.5,
+    "solve_rate": 0.04,
+    "mean_runs": 8.8,
+    "first_run_rate": 0.0
+   },
+   "zincblende": {
+    "n": 10,
+    "score_0_100": 0.0,
+    "solve_rate": 0.0,
+    "mean_runs": 9.0,
+    "first_run_rate": 0.0
+   }
+  },
+  "by_version": {
+   "rearranged": {
+    "n": 100,
+    "score_0_100": 6.0,
+    "solve_rate": 0.1,
+    "mean_runs": 8.52,
+    "first_run_rate": 0.02
+   }
+  },
+  "by_klass": {
+   "closed shell": {
+    "n": 17,
+    "score_0_100": 5.1,
+    "solve_rate": 0.118,
+    "mean_runs": 8.59,
+    "first_run_rate": 0.0
+   },
+   "magnetic 3d": {
+    "n": 13,
+    "score_0_100": 15.4,
+    "solve_rate": 0.231,
+    "mean_runs": 7.77,
+    "first_run_rate": 0.077
+   },
+   "other": {
+    "n": 70,
+    "score_0_100": 4.5,
+    "solve_rate": 0.071,
+    "mean_runs": 8.64,
+    "first_run_rate": 0.014
+   }
+  },
+  "by_magnet": {
+   "nonmagnetic": {
+    "n": 62,
+    "score_0_100": 5.4,
+    "solve_rate": 0.081,
+    "mean_runs": 8.56,
+    "first_run_rate": 0.032
+   },
+   "strong_magnet": {
+    "n": 29,
+    "score_0_100": 6.0,
+    "solve_rate": 0.138,
+    "mean_runs": 8.52,
+    "first_run_rate": 0.0
+   },
+   "weak_magnet": {
+    "n": 9,
+    "score_0_100": 9.7,
+    "solve_rate": 0.111,
+    "mean_runs": 8.22,
+    "first_run_rate": 0.0
+   }
+  },
+  "weak_magnet_max_muB": 1.0
+ },
+ "perovskite": {
+  "n": 100,
+  "n_errors": 0,
+  "reward_mean": 0.07125,
+  "score_0_100": 7.1250000000000036,
+  "solve_rate": 0.09,
+  "first_run_rate": 0.04,
+  "mean_runs": 8.43,
+  "mean_runs_when_solved": 2.6666666666666665,
+  "mean_qe_runs_used": 6.65,
+  "mean_turns": 11.02,
+  "mean_output_tokens": 5234.27,
+  "mean_seq_len": 16496.62,
+  "max_seq_len": 28208,
+  "format_error_rate": 0.0022471910112359553,
+  "format_error_episode_rate": 0.02,
+  "no_tool_call_rate": 0.22,
+  "truncated_turn_rate": 0.1424682395644283,
+  "retokenized_turns": 0,
+  "termination": {
+   "context_cap": 5,
+   "max_runs": 61,
+   "max_turns": 3,
+   "no_tool_call": 22,
+   "solved": 9
+  },
+  "tool_calls_per_episode": {
+   "invalid": 0.02,
+   "qe_run": 7.55,
+   "query_pool": 1.33
+  },
+  "n_tasks": 100,
+  "ci": {
+   "mean_runs_ci95": [
+    8.02,
+    8.78
+   ],
+   "score_ci95": [
+    2.8,
+    12.3
+   ],
+   "solved_pct_ci95": [
+    4.0,
+    15.0
+   ]
+  },
+  "by_structure": {
+   "perovskite": {
+    "n": 100,
+    "score_0_100": 7.1,
+    "solve_rate": 0.09,
+    "mean_runs": 8.43,
+    "first_run_rate": 0.04
+   }
+  },
+  "by_version": {
+   "normal": {
+    "n": 100,
+    "score_0_100": 7.1,
+    "solve_rate": 0.09,
+    "mean_runs": 8.43,
+    "first_run_rate": 0.04
+   }
+  },
+  "by_klass": {
+   "closed shell": {
+    "n": 37,
+    "score_0_100": 7.1,
+    "solve_rate": 0.081,
+    "mean_runs": 8.43,
+    "first_run_rate": 0.027
+   },
+   "magnetic 3d": {
+    "n": 19,
+    "score_0_100": 23.0,
+    "solve_rate": 0.263,
+    "mean_runs": 7.16,
+    "first_run_rate": 0.158
+   },
+   "other": {
+    "n": 44,
+    "score_0_100": 0.3,
+    "solve_rate": 0.023,
+    "mean_runs": 8.98,
+    "first_run_rate": 0.0
+   }
+  },
+  "by_magnet": {
+   "nonmagnetic": {
+    "n": 51,
+    "score_0_100": 5.1,
+    "solve_rate": 0.059,
+    "mean_runs": 8.59,
+    "first_run_rate": 0.02
+   },
+   "strong_magnet": {
+    "n": 28,
+    "score_0_100": 16.1,
+    "solve_rate": 0.214,
+    "mean_runs": 7.71,
+    "first_run_rate": 0.107
+   },
+   "weak_magnet": {
+    "n": 21,
+    "score_0_100": 0.0,
+    "solve_rate": 0.0,
+    "mean_runs": 9.0,
+    "first_run_rate": 0.0
+   }
+  },
+  "weak_magnet_max_muB": 1.0
+ }
+}

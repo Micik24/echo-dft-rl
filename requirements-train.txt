@@ -1,0 +1,14 @@
+# Trainer / evaluator environment. These are the exact versions the CPU test suite passed on
+# (2026-12-23, Python 3.12); on the GPU box pip installs the CUDA build of the same torch version.
+torch==2.16.0
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface_hub==2.8.0
+numpy==2.5.5
+Jinja2==3.1.6
+requests>=2.32
+pytest==9.2.0
+wandb
